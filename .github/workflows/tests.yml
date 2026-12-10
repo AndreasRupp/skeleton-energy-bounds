@@ -1,0 +1,27 @@
+name: tests
+on: [push, pull_request]
+jobs:
+  tests:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: LAPACK (Linux)
+        if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y liblapack-dev libblas-dev
+      - run: pip install -r requirements.txt
+      - name: quick tests (both backends)
+        env:
+          OMP_NUM_THREADS: 1
+        run: |
+          python tests/test_conventions.py
+          python tests/test_patch_exact.py
+          python tests/test_fem.py
+          python tests/test_fem2d.py

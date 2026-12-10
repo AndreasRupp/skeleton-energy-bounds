@@ -1,0 +1,3 @@
+[submodule "external/HyperHDG"]
+	path = external/HyperHDG
+	url = https://github.com/HyperHDG/HyperHDG.git

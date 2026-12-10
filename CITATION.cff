@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "Skeleton approximation and energy bounds for thin networks: code for the numerical experiments"
+authors:
+  - family-names: Dwivedi
+    given-names: Mukul
+    orcid: "https://orcid.org/0000-0002-5891-2788"
+  - family-names: Rupp
+    given-names: Andreas
+    orcid: "https://orcid.org/0000-0001-5527-7187"
+preferred-citation:
+  type: article
+  title: "Skeleton Approximation and Energy Bounds for Thin Networks"
+  authors:
+    - family-names: Dwivedi
+      given-names: Mukul
+    - family-names: Rupp
+      given-names: Andreas
+  notes: "arXiv identifier to be added"

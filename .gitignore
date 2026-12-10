@@ -1,0 +1,10 @@
+# local environment and generated files (produced by run_all.sh)
+.venv/
+build/
+meshes/
+logs/
+results/
+figures/
+__pycache__/
+*.pyc
+.DS_Store

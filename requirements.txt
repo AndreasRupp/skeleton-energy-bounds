@@ -1,0 +1,5 @@
+# Python packages used by both backends (versions of the runs in results/)
+numpy==2.0.2
+scipy==1.13.1
+matplotlib==3.9.4
+ngsolve==6.2.2506
