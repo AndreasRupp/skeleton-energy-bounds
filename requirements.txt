@@ -3,3 +3,5 @@ numpy==2.0.2
 scipy==1.13.1
 matplotlib==3.9.4
 ngsolve==6.2.2506
+# NGSolve 6.2.2506 on Linux links against libmkl_rt.so.2 (MKL 2025); MKL 2026 ships a newer major version
+mkl<2026; sys_platform == "linux"
